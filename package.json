@@ -96,7 +96,7 @@
     "@vscode/l10n-dev": "^0.0.35",
     "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "^4.1.1",
-    "cspell": "^10.5.2",
+    "cspell": "^10.6.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
