@@ -101,7 +101,7 @@
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-n": "^18.6.0",
-    "mocha": "^11.8.0",
+    "mocha": "^11.8.2",
     "ovsx": "^1.5.0",
     "prettier": "^3.10.3",
     "tmp": "^0.2.7",
