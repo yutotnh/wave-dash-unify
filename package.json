@@ -91,7 +91,7 @@
     "@types/node": "24.x",
     "@types/tmp": "^0.2.6",
     "@types/vscode": "1.66.0",
-    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.77.0",
     "@vscode/l10n-dev": "^0.0.35",
     "@vscode/test-electron": "^4.0.0",
